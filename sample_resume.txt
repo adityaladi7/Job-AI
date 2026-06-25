@@ -1,0 +1,28 @@
+Aditya "Bunny" Gaur
+Junior Manager - Data Analytics
+Bengaluru, India | bunny@example.com | +91-98765-43210
+linkedin.com/in/adityagaur | github.com/adityagaur
+
+SUMMARY
+Data analytics professional with experience in NLP pipeline development, A/B
+experimentation, data validation frameworks, API test automation, and BI
+dashboarding. Background includes building abuse-detection systems and
+performance analytics at scale.
+
+SKILLS
+Python, SQL, Power BI, Tableau, Looker, NLP, A/B Testing, API Automation,
+Data Validation, Pandas, Playwright
+
+WORK EXPERIENCE
+Junior Manager - Data Analytics | Schneider Electric | Jan 2024 - Present
+- Built BI dashboards in Power BI and Looker for performance analytics
+- Designed data validation frameworks to catch pipeline quality issues
+- Ran A/B experiments to support product decisions
+
+Data/Trust & Safety Associate | Amazon | Jun 2021 - Dec 2023
+- Built NLP abuse-detection pipeline for Japanese-language content
+- Automated API test suites to validate platform integrity
+- Partnered with cross-functional teams on data quality initiatives
+
+EDUCATION
+B.Tech, Computer Science | Some University | 2021
